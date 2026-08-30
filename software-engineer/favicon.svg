@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="AP portfolio icon">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#dcfff8" stop-opacity="0.28" />
+      <stop offset="60%" stop-color="#b8f2e6" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#b8f2e6" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="100" height="100" rx="24" fill="#202020" />
+  <circle cx="50" cy="50" r="34" fill="url(#glow)" />
+  <text
+    x="50"
+    y="61"
+    text-anchor="middle"
+    font-size="46"
+    font-weight="700"
+    letter-spacing="1.5"
+    font-family="Georgia, 'Times New Roman', serif"
+    fill="none"
+    stroke="#b8f2e6"
+    stroke-width="2.2"
+    paint-order="stroke fill"
+  >AP</text>
+</svg>
